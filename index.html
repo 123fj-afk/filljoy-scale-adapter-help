@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scale Adapters - Filljoy Help</title>
+    <link rel="icon" type="image/png" href="images/Filljoy_Logo-Icon-Green.png">
+    <link rel="apple-touch-icon" href="images/Filljoy_Logo-Icon-Green.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: #0a1628;
+            background-image: radial-gradient(ellipse at top, #0f2137 0%, #0a1628 60%);
+            background-attachment: fixed;
+            color: #ffffff;
+            line-height: 1.6;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 120px 24px 60px;
+            flex: 1;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 16px 0;
+            background: linear-gradient(180deg, #060d18 0%, #0a1628 100%);
+            border-bottom: 1px solid rgba(74, 222, 128, 0.4);
+        }
+
+        .navbar-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .wordmark {
+            margin-top: 7px;
+        }
+
+        .wordmark img {
+            height: 36px;
+            width: auto;
+        }
+
+        .nav-contact {
+            background: #4ade80;
+            color: #0a1628;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 8px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .nav-contact:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(74, 222, 128, 0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+        }
+
+        .header h1 {
+            font-size: 34px;
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .header p {
+            font-size: 18px;
+            color: #94a3b8;
+            max-width: 480px;
+            margin: 0 auto;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 24px;
+            margin-bottom: 64px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            padding: 32px 24px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: rgba(74, 222, 128, 0.3);
+            background: rgba(74, 222, 128, 0.05);
+            transform: translateY(-4px);
+        }
+
+        .card-image {
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .card h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            letter-spacing: -0.01em;
+            color: #ffffff;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #4ade80;
+            color: #0a1628;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 20px rgba(74, 222, 128, 0.3);
+        }
+
+        .footer {
+            text-align: center;
+            padding: 40px 24px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.02);
+            color: #94a3b8;
+        }
+
+        .footer h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+
+        .footer a {
+            color: #4ade80;
+            font-size: 15px;
+            text-decoration: none;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 100px 20px 40px;
+            }
+
+            .header h1 {
+                font-size: 26px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .card-image {
+                height: 150px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="https://filljoy.co" class="wordmark"><img src="images/Filljoy_Wordmark-Black-BG.png" alt="Filljoy" width="120" height="36" fetchpriority="high" decoding="async"></a>
+            <a href="mailto:support@filljoy.co" class="nav-contact">Contact Us</a>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <h1>Scale Adapters</h1>
+            <p>Identify which adapter you have from the images below, then open the troubleshooting guide for your model.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <img
+                    src="images/filljoy-box.png"
+                    alt="Filljoy Box"
+                    class="card-image"
+                >
+                <h2>Filljoy Box</h2>
+                <a href="https://docs.google.com/presentation/d/1xR2tVPLexMLrOQLkOdscq2QOz68Z29ho-RnmYf0CZ3s/edit?usp=sharing" class="btn" target="_blank" rel="noopener">Troubleshooting guide</a>
+            </div>
+
+            <div class="card">
+                <img
+                    src="images/glinet-router.png"
+                    alt="Gli.Net router"
+                    class="card-image"
+                >
+                <h2>Gli.Net Router</h2>
+                <a href="https://docs.google.com/presentation/d/1R6DGq7ZXhO_vKSuFSvYoHSc_h6veWeXfl0xEpjey_08/edit?usp=sharing" class="btn" target="_blank" rel="noopener">Troubleshooting guide</a>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <h3>Still need help?</h3>
+        Contact us at <a href="mailto:support@filljoy.co">support@filljoy.co</a>
+    </footer>
+</body>
+</html>
